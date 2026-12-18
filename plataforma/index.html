@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plataforma Google Cash: venda serviços digitais para empresas</title>
+<meta name="description" content="Plataforma com ferramentas para encontrar empresas, criar páginas com IA e oferecer serviços, com passo a passo do zero. R$ 117, pagamento único.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:title" content="Plataforma Google Cash: venda serviços para empresas">
+<meta property="og:description" content="Veja em 3 minutos como funciona, na tela.">
+<meta property="og:image" content="https://google-cash.vercel.app/plataforma/capa-vsl.webp">
+<link rel="icon" href="/assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Host+Grotesk:wght@300;500;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0b0c;--cream:#f6efe4;--amber:#f5a524;--yellow:#ffc51f;--blue:#1633c8;--paper:#e4e4e6;--mut:#b3aca1}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--cream);font:500 17px/1.55 'Host Grotesk',system-ui,sans-serif;letter-spacing:-.01em;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+.w{width:min(1080px,100%);margin:auto;padding:0 20px}
+.serif{white-space:nowrap;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;letter-spacing:-.02em}
+.cond{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.08}
+svg.i{width:1.4em;height:1.4em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.hero{background:radial-gradient(700px 520px at 50% 0,rgba(214,104,16,.42),transparent 75%);padding:22px 0 56px;text-align:center}
+.marca{font-weight:800;font-size:19px;letter-spacing:-.04em}
+h1{font-weight:300;font-size:clamp(32px,7.4vw,62px);line-height:1.06;letter-spacing:-.045em;margin:26px auto 14px;max-width:17ch;text-wrap:balance}
+h1 b{display:block;color:var(--amber);font-size:1.16em;line-height:1.05;margin:.06em 0}
+.sub{color:var(--mut);max-width:44ch;margin:0 auto 26px}
+.player{position:relative;max-width:min(400px,100%);margin:auto;border-radius:20px;overflow:hidden;border:1.5px solid rgba(245,165,36,.6);box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 70px rgba(245,140,20,.2);background:#000;aspect-ratio:9/16}
+.player video{width:100%;height:100%}
+.play{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 45%);color:var(--cream);cursor:pointer;display:flex;align-items:flex-end;padding:0 0 5%;justify-content:center;font:700 17px 'Host Grotesk',sans-serif}
+.play span{display:flex;align-items:center;gap:14px;background:var(--amber);color:#190c00;border-radius:99px;padding:10px 24px 10px 15px;transition:transform .25s cubic-bezier(.34,1.5,.64,1)}
+.play:hover span{transform:scale(1.05)}
+.play svg{width:30px;height:30px;fill:#190c00}
+.tocando .play{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;background:var(--yellow);color:#150e00;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em;padding:17px 30px;border-radius:99px;min-height:58px;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(255,197,31,.28)}
+.hero .btn{margin-top:26px}
+.nota{color:var(--mut);font-size:14.5px;margin-top:13px}
+.claro{background:var(--paper) radial-gradient(rgba(0,0,0,.1) 1px,transparent 1.3px) 0 0/7px 7px;color:#111;padding:64px 0}
+.claro h2{color:var(--blue);font-size:clamp(46px,12vw,104px);margin-bottom:30px}
+.passos{display:grid;gap:0;list-style:none;padding:0}
+.passos li{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 0;border-top:3px solid var(--blue)}
+.passos .n{font-size:58px;color:var(--blue);line-height:1}
+.passos h3{font-size:25px;font-weight:800;letter-spacing:-.04em;line-height:1.15;margin-bottom:5px}
+.passos p{color:#3c3c42}
+.esc{padding:68px 0}
+h2.leve{font-weight:300;font-size:clamp(34px,7vw,60px);letter-spacing:-.045em;line-height:1.06}
+h2.leve .serif{white-space:nowrap;color:var(--amber)}
+.telas{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 20px 14px;margin:0 -20px;scrollbar-width:thin;scrollbar-color:#55493a transparent}
+.telas figure{flex:0 0 min(250px,68vw);scroll-snap-align:center}
+.telas .t{height:370px;overflow:hidden;border-radius:20px;border:1px solid rgba(245,165,36,.35);background:#f0f4ff}
+.telas figcaption{margin-top:12px;font-weight:700}
+.telas figcaption small{display:block;font-weight:500;font-size:15px;color:var(--mut);line-height:1.4}
+.mod{display:grid;gap:0 36px;margin-top:34px;padding:0;list-style:none}
+.mod li{display:flex;gap:13px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(246,239,228,.13)}
+.mod svg{color:var(--amber)}
+.franco{border-top:1px solid rgba(246,239,228,.13)}
+.franco ul{list-style:none;padding:0;margin-top:26px;display:grid;gap:18px;max-width:680px}
+.franco li{display:flex;gap:15px}
+.franco svg{color:var(--amber);margin-top:1px}
+.oferta{position:relative;overflow:hidden}
+.oferta .g{display:grid;gap:26px;align-items:end}
+.oferta h2{margin-bottom:6px}
+.preco{font-size:clamp(104px,30vw,210px);color:var(--blue);line-height:1.05}
+.preco small{font-size:.36em;vertical-align:.95em;margin-right:.1em}
+.oferta .btn{background:var(--blue);color:#fff;width:100%}
+.oferta .btn:hover{box-shadow:0 16px 40px rgba(22,51,200,.3)}
+.oferta p{color:#3c3c42}
+.oferta .nota{color:#3c3c42}
+.oferta img{margin-bottom:-64px;width:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 94%,transparent)}
+.foto{position:relative}
+.fita{position:absolute;top:-16px;right:2%;background:var(--yellow);color:var(--blue);padding:6px 16px 8px;transform:rotate(-2deg);font-size:clamp(20px,5vw,30px);white-space:nowrap;z-index:1}
+details{border-bottom:1px solid rgba(246,239,228,.15)}
+summary{cursor:pointer;font-weight:700;font-size:19px;padding:19px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary svg{color:var(--amber);transition:transform .25s}
+details[open] summary svg{transform:rotate(45deg)}
+details p{color:var(--mut);padding-bottom:20px;max-width:62ch}
+footer{border-top:1px solid rgba(246,239,228,.13);padding:28px 0 40px;color:var(--mut);font-size:14.5px}
+footer p+p{margin-top:8px}
+@media(min-width:760px){
+ .player{max-width:min(400px,46vh)}.hero{padding-top:18px}h1{margin-top:16px}.oferta h2{font-size:78px}
+ .mod{grid-template-columns:1fr 1fr}
+ .passos{grid-template-columns:repeat(3,1fr);gap:28px}.passos li{grid-template-columns:1fr}
+ .oferta .g{grid-template-columns:1fr 1.1fr}.oferta .btn{width:auto}
+ .telas{overflow:visible}.telas figure{flex:1}
+ .claro,.esc{padding:88px 0}.oferta img{margin-bottom:-88px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+ <symbol id="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.500v.01"/></symbol>
+</svg>
+
+<header class="hero"><div class="w">
+ <div class="marca">Google Cash</div>
+ <h1>Venda <b class="serif">serviços</b> para empresas, pela plataforma Google Cash</h1>
+ <p class="sub">Ferramentas de prospecção, mensagem automática e IA, com passo a passo do zero lá dentro. Veja na tela como funciona.</p>
+ <div class="player" id="player">
+  <video id="v" playsinline preload="none" poster="/plataforma/capa-vsl.webp" aria-label="Vídeo de 3 minutos com legenda"><source src="/plataforma/vsl.mp4" type="video/mp4"></video>
+  <button class="play" id="play" type="button"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>Assistir, 3 minutos</span></button>
+ </div>
+ <a class="btn" data-c="topo" href="/checkout.html">Quero entrar por R$ 117 <svg class="i" aria-hidden="true"><use href="#seta"/></svg></a>
+ <p class="nota">Pagamento único, no PIX ou no cartão. 7 dias para desistir.</p>
+</div></header>
+
+<main>
+<section class="claro"><div class="w">
+ <h2 class="cond">Três passos</h2>
+ <ol class="passos">
+  <li><span class="n cond">1</span><div><h3>Encontre a empresa</h3><p>Procure no Google Maps negócios da sua cidade que já têm clientes, mas cuidam pouco da presença digital.</p></div></li>
+  <li><span class="n cond">2</span><div><h3>Crie a página com IA</h3><p>Use os comandos prontos do app, com as informações da empresa, e chegue com algo pronto para mostrar.</p></div></li>
+  <li><span class="n cond">3</span><div><h3>Ofereça conversando</h3><p>Chame por ligação, áudio ou mensagem. Os scripts ajudam a começar a conversa e responder objeções.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="esc"><div class="w">
+ <h2 class="leve">O que tem <span class="serif">na plataforma</span></h2>
+ <div class="telas" tabindex="0" aria-label="Telas da plataforma">
+  <figure><div class="t"><img loading="lazy" src="/plataforma/scripts.webp" alt="Tela de scripts de conversa"></div><figcaption>Scripts de conversa<small>Do primeiro contato ao fechamento</small></figcaption></figure>
+  <figure><div class="t"><img loading="lazy" src="/plataforma/prospectar.webp" alt="Tela de ferramentas de prospecção"></div><figcaption>Prospecção<small>Calculadora de meta e checklist</small></figcaption></figure>
+  <figure><div class="t"><img loading="lazy" src="/plataforma/pagina.webp" alt="Tela do gerador de página"></div><figcaption>Página de vendas<small>Preencha os dados e gere a página</small></figcaption></figure>
+  <figure><div class="t"><img loading="lazy" src="/plataforma/criativos.webp" alt="Tela do gerador de criativos"></div><figcaption>Criativos<small>Imagens de anúncio com IA</small></figcaption></figure>
+ </div>
+ <ul class="mod">
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Como encontrar clientes e fazer a primeira venda</li>
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Google Meu Negócio e avaliações</li>
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Google Ads, Meta Ads e TikTok</li>
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Páginas de vendas gratuitas</li>
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Edição de imagem e vídeo</li>
+  <li><svg class="i" aria-hidden="true"><use href="#ok"/></svg>Pacotes de serviços e automação com IA</li>
+ </ul>
+</div></section>
+
+<section class="esc franco"><div class="w">
+ <h2 class="leve">Antes de comprar, <span class="serif">saiba</span></h2>
+ <ul>
+  <li><svg class="i" aria-hidden="true"><use href="#info"/></svg><span>A Google Cash é uma plataforma de ferramentas e treinamento. Você trabalha por conta própria, vendendo serviços para empresas; não existe salário fixo.</span></li>
+  <li><svg class="i" aria-hidden="true"><use href="#info"/></svg><span>Quanto você ganha depende de quantas empresas chama, do preço que cobra e de quem aceita. Nem todo cliente fecha.</span></li>
+  <li><svg class="i" aria-hidden="true"><use href="#info"/></svg><span>Você precisa de celular ou computador com internet e de disposição para conversar com donos de empresa.</span></li>
+ </ul>
+</div></section>
+
+<section class="claro oferta" id="comprar"><div class="w g">
+ <div>
+  <h2 class="cond">Comece pelo <span style="white-space:nowrap">passo 1</span></h2>
+  <div class="preco cond"><small>R$</small>117</div>
+  <p style="margin:6px 0 20px">Acesso à plataforma, às ferramentas e ao passo a passo do zero, em pagamento único.</p>
+  <a class="btn" data-c="oferta" href="/checkout.html">Ir para o pagamento <svg class="i" aria-hidden="true"><use href="#seta"/></svg></a>
+  <p class="nota">PIX ou cartão. O acesso chega no seu e-mail.</p>
+ </div>
+ <div class="foto"><span class="fita cond">Na tela, sem enrolação</span><img loading="lazy" src="/plataforma/mesa.webp" width="900" height="642" alt="Gustavo Henryks com fone de atendimento, sentado em frente a um computador antigo"></div>
+</div></section>
+
+<section class="esc"><div class="w">
+ <h2 class="leve" style="margin-bottom:20px">Dúvidas <span class="serif">comuns</span></h2>
+ <details><summary>Preciso ter experiência?<svg class="i" aria-hidden="true"><use href="#mais"/></svg></summary><p>Não. O passo a passo dentro da plataforma começa do básico: como achar empresas, o que olhar no perfil delas e como puxar conversa.</p></details>
+ <details><summary>A plataforma é do Google?<svg class="i" aria-hidden="true"><use href="#mais"/></svg></summary><p>Não. É uma plataforma independente que ensina a usar ferramentas como Google Maps, Google Meu Negócio e Google Ads. Não temos vínculo com o Google.</p></details>
+ <details><summary>Tem garantia de ganho?<svg class="i" aria-hidden="true"><use href="#mais"/></svg></summary><p>Não. Ninguém pode garantir quanto você vai vender. Você recebe o método, os scripts e as ferramentas; o resultado varia de pessoa para pessoa.</p></details>
+ <details><summary>E se eu não gostar?<svg class="i" aria-hidden="true"><use href="#mais"/></svg></summary><p>Você tem 7 dias a partir da compra para desistir e receber o dinheiro de volta, como garante o Código de Defesa do Consumidor.</p></details>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <p>Google Cash, da Henryks Group. Plataforma independente, sem vínculo, parceria ou aprovação do Google. Google, Google Maps e Google Ads são marcas do Google LLC.</p>
+ <p><a href="/privacy.html">Privacidade</a></p>
+</div></footer>
+
+<script>
+(function(){
+ var v=document.getElementById('v'),box=document.getElementById('player');
+ // As medições que a página antiga já usava; desligadas em teste local.
+ var real=/vercel\.app$/.test(location.hostname);
+ window.dataLayer=window.dataLayer||[];
+ if(real){
+  (function(w,d,s,l,i){w[l].push({'gtm.start':Date.now(),event:'gtm.js'});var j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(j)})(window,document,'script','dataLayer','GTM-W72HZGKC');
+  !function(f,b,e,u,n,t){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=u;b.head.appendChild(t)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','2751970718514739');fbq('track','PageView');
+  !function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};ttq.load('D7HB5FRC77U8DEPHGQR0');ttq.page();}(window,document,'ttq');
+ }
+ function ev(n,d){dataLayer.push(Object.assign({event:n},d||{}))}
+ document.getElementById('play').onclick=function(){v.play();v.focus()};
+ var viu=false,marcas=[25,50,75];
+ v.addEventListener('play',function(){box.classList.add('tocando');v.controls=true;if(!viu){viu=true;ev('video_start');if(window.fbq)fbq('track','ViewContent',{content_name:'Google Cash VSL',content_type:'video'})}});
+ v.addEventListener('timeupdate',function(){var p=v.currentTime/v.duration*100;while(marcas.length&&p>=marcas[0])ev('video_progress',{percent:marcas.shift()})});
+ v.addEventListener('ended',function(){ev('video_complete')});
+ document.querySelectorAll('a[data-c]').forEach(function(a){
+  a.href='/checkout.html'+location.search; // leva a origem do anúncio junto
+  a.addEventListener('click',function(){ev('checkout_click',{local:a.dataset.c});if(window.fbq)fbq('track','InitiateCheckout',{value:117,currency:'BRL'})});
+ });
+})();
+</script>
+</body>
+</html>
